@@ -1,0 +1,21 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/megaptera-novaeangliae> a eco:MammalSpecimen ;
+    dct:title "Humpback Whale" ;
+    dwc:scientificName "Megaptera novaeangliae" ;
+    dwc:vernacularName "Humpback whale" ;
+    dwc:order "Artiodactyla" ;
+    dwc:family "Balaenopteridae" ;
+    eco:bodyPlan "cetacean" ;
+    eco:bodyLengthM "14.5"^^xsd:decimal ;
+    eco:spanM "14.0806"^^xsd:decimal ;
+    eco:adultMassKg "30000.0"^^xsd:decimal ;
+    eco:groundContact "basal_y_0" ;
+    eco:nonViolent true ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/megaptera-novaeangliae#socket_paw_or_fluke> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/megaptera-novaeangliae#socket_gaze> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/megaptera-novaeangliae#socket_forage> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/megaptera-novaeangliae#socket_blowhole_or_muzzle> .
