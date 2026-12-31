@@ -1,5 +1,5 @@
 schema: "yaml-ld-q42/v2"
-"@id": "https://ecopunk.org/entity/taxa/megaptera-novaeangliae"
+"@id": "https://ns.civics.au/ecopunk/entity/taxa/megaptera-novaeangliae"
 "@type": "HypermediaAssetManifest"
 name: "megaptera-novaeangliae"
 slug: "megaptera-novaeangliae"
@@ -36,3 +36,18 @@ maturity_tier: "M0"
 provenance:
   was_derived_from: "urn:sha256:b0787b1b766ace3bd499857a8fabebdbb752d7303b439e03c38ea6f4e00f731d"
   pre_upgrade_sha256: "b0787b1b766ace3bd499857a8fabebdbb752d7303b439e03c38ea6f4e00f731d"
+
+spatial_boundaries:
+  aabb_min_m: [-5.4809, -0.0001, -7.0823]
+  aabb_max_m: [5.4809, 2.1702, 6.9984]
+  coordinate_frame: "right_handed_y_up_meters"
+
+multi_scale_layers:
+  - "L0Continuum"
+  - "L1RigidArticulatedPgaXpbd"
+  - "L2SoftBodyFluid"
+  - "L3MolecularChemical"
+  - "L4CellularBiological"
+  - "L5EcologicalGeomorphic"
+  - "L6QuantumPhysics"
+human_review_status: "PENDING_HUMAN_REVIEW"

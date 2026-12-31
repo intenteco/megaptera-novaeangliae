@@ -1,7 +1,7 @@
 {
   "schema_version": "yaml-ld-q42/v2",
   "asset_schema": "hmc-asset-schema/v2",
-  "@id": "https://ecopunk.org/entity/taxa/megaptera-novaeangliae",
+  "@id": "https://ns.civics.au/ecopunk/entity/taxa/megaptera-novaeangliae",
   "slug": "megaptera-novaeangliae",
   "title": "Humpback Whale",
   "source_repo": "eco-intent",

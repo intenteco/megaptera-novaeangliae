@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 279616,
-    "path": "\\\\?\\C:\\github\\eco-intent\\megaptera-novaeangliae\\dist\\megaptera-novaeangliae.10d",
+    "path": "\\/?/<workspace>/eco-intent/megaptera-novaeangliae/dist/megaptera-novaeangliae.10d",
     "sha256": "9d046c481e490ec89a1c774bf89719bddd28cab548b7141ce74f709bc60901e7"
   },
   "textures": {
