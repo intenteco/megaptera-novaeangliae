@@ -2,22 +2,22 @@
   "projection": {
     "active_harmonic_order": 12,
     "bounds_max": [
-      5.480879783630371,
-      2.170171022415161,
-      6.998350143432617
+      0.3568899929523468,
+      0.26160600781440735,
+      0.9945330023765564
     ],
     "bounds_min": [
-      -5.480879783630371,
-      -0.00005851851892657578,
-      -7.082250118255615
+      -0.36313000321388245,
+      -0.26804500818252563,
+      -0.9985629916191101
     ],
     "camera_aspect": 1.0,
-    "camera_distance": 25.36559295654297,
+    "camera_distance": 3.0823118686676025,
     "camera_fit_margin": 1.0800000429153442,
     "camera_target": [
-      0.0,
-      1.0850563049316406,
-      -0.04194998741149902
+      -0.0031200051307678223,
+      -0.003219500184059143,
+      -0.0020149946212768555
     ],
     "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
@@ -43,8 +43,8 @@
       ]
     },
     "materials": "canonical-MAT1",
-    "normals": "authored",
-    "requested_camera_distance": 25.36559295654297,
+    "normals": "absent-renderer-derived",
+    "requested_camera_distance": 3.0823118686676025,
     "screen_space_ao_available": true,
     "screen_space_ao_radius_m": 0.05000000074505806,
     "screen_space_ao_samples": 12,
@@ -52,71 +52,73 @@
     "shadows_available": true,
     "tangents": "authored",
     "texture_coordinates": "authored-UV01",
-    "triangle_count": 19448,
-    "vertex_count": 9780,
+    "triangle_count": 40000,
+    "vertex_count": 24513,
     "vertical_tan_half_fov": 0.4142135679721832
   },
   "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 2932352,
-    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\megaptera-novaeangliae\\subd\\export\\megaptera-novaeangliae-pbr.10d",
-    "sha256": "33d84e776c51e5ac745da2abe10e423c98c8763d05c586c24a9275ca90f5fd11"
+    "bytes": 1403712,
+    "path": "\\\\?\\C:\\Users\\Hp\\AppData\\Local\\Temp\\n10d_megaptera-novaeangliae_p5jvn54a\\megaptera-novaeangliae-pbr.10d",
+    "sha256": "2119383f8d94cc71fb0fcd9f01b1be58496ba659630787e77dc89d0b79ffb6ab"
   },
   "textures": {
+    "asset_key": "outputs/megaptera-novaeangliae-pbr.10d",
     "auto_discovered": false,
-    "requested": 0,
-    "resident": 0,
-    "status": "no external MAT4 textures referenced"
+    "hmc_path": "C:\\Users\\Hp\\AppData\\Local\\Temp\\n10d_megaptera-novaeangliae_p5jvn54a\\stage\\megaptera-novaeangliae.hmc",
+    "hmc_sha256": "31475e68dddd6260071715e002d69cc0645f6d3522db1ae795ca4452c2dd19cb",
+    "requested": 2,
+    "resident": 2
   },
   "views": [
     {
-      "bytes": 4733200,
-      "camera_distance_applied": 25.36559295654297,
-      "camera_distance_requested": 25.36559295654297,
+      "bytes": 4750862,
+      "camera_distance_applied": 3.0823118686676025,
+      "camera_distance_requested": 3.0823118686676025,
       "camera_pitch": 0.2800000011920929,
       "camera_target": [
-        0.0,
-        1.0850563049316406,
-        -0.04194998741149902
+        -0.0031200051307678223,
+        -0.003219500184059143,
+        -0.0020149946212768555
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "d9b933450d4dd37f81ff6d847d99e9711194a7aa37d1ed12428496dffd289ef0",
+      "sha256": "08c5df4a7d08b5c1328af2f02c6c5fbe85251ac1eaca47c4422381f42400ae8e",
       "width": 2048
     },
     {
-      "bytes": 4728182,
-      "camera_distance_applied": 25.36559295654297,
-      "camera_distance_requested": 25.36559295654297,
+      "bytes": 4746055,
+      "camera_distance_applied": 3.0823118686676025,
+      "camera_distance_requested": 3.0823118686676025,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
-        0.0,
-        1.0850563049316406,
-        -0.04194998741149902
+        -0.0031200051307678223,
+        -0.003219500184059143,
+        -0.0020149946212768555
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "2ba51ad6e22aa47d88ae4f2e27033d1cc47bbddee539113457c397cbd2690797",
+      "sha256": "e7bc121494781e403dc1d142938963109adbd63243161fcce175cdb19f9fa960",
       "width": 2048
     },
     {
-      "bytes": 4712946,
-      "camera_distance_applied": 25.36559295654297,
-      "camera_distance_requested": 25.36559295654297,
+      "bytes": 4729813,
+      "camera_distance_applied": 3.0823118686676025,
+      "camera_distance_requested": 3.0823118686676025,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
-        0.0,
-        1.0850563049316406,
-        -0.04194998741149902
+        -0.0031200051307678223,
+        -0.003219500184059143,
+        -0.0020149946212768555
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "c73403e0a4c390f5a1b383e9d715a3b71f16dec393b9246f66b9867133e3bb05",
+      "sha256": "558743760dd6dfad6ccb8af7840f8afec9f3b914ced4c7e15196f4c093889b31",
       "width": 2048
     }
   ]
