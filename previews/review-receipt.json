@@ -8,7 +8,7 @@
     ],
     "bounds_min": [
       -5.480879783630371,
-      -5.851851892657578e-05,
+      -0.00005851851892657578,
       -7.082250118255615
     ],
     "camera_aspect": 1.0,
@@ -19,7 +19,7 @@
       1.0850563049316406,
       -0.04194998741149902
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
     "holo_segment_count": 25,
     "lighting": {
@@ -50,8 +50,8 @@
     "screen_space_ao_samples": 12,
     "screen_space_ao_strength": 0.75,
     "shadows_available": true,
-    "tangents": "absent-renderer-derived",
-    "texture_coordinates": "absent",
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
     "triangle_count": 19448,
     "vertex_count": 9780,
     "vertical_tan_half_fov": 0.4142135679721832
@@ -60,16 +60,19 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 279616,
-    "path": "\\/?/<workspace>/eco-intent/megaptera-novaeangliae/dist/megaptera-novaeangliae.10d",
-    "sha256": "9d046c481e490ec89a1c774bf89719bddd28cab548b7141ce74f709bc60901e7"
+    "bytes": 2932352,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\megaptera-novaeangliae\\subd\\export\\megaptera-novaeangliae-pbr.10d",
+    "sha256": "33d84e776c51e5ac745da2abe10e423c98c8763d05c586c24a9275ca90f5fd11"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 138022,
+      "bytes": 4733200,
       "camera_distance_applied": 25.36559295654297,
       "camera_distance_requested": 25.36559295654297,
       "camera_pitch": 0.2800000011920929,
@@ -81,11 +84,11 @@
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "1e60df7c32062187a7be83d914271590f05cbcfe6964c8360f978f570dd4c7c4",
+      "sha256": "d9b933450d4dd37f81ff6d847d99e9711194a7aa37d1ed12428496dffd289ef0",
       "width": 2048
     },
     {
-      "bytes": 123879,
+      "bytes": 4728182,
       "camera_distance_applied": 25.36559295654297,
       "camera_distance_requested": 25.36559295654297,
       "camera_pitch": 0.11999999731779099,
@@ -97,11 +100,11 @@
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "212f169b504b2fdc3f9853caa378c86dcf7202425ae3ef7d9f27af8158312078",
+      "sha256": "2ba51ad6e22aa47d88ae4f2e27033d1cc47bbddee539113457c397cbd2690797",
       "width": 2048
     },
     {
-      "bytes": 120837,
+      "bytes": 4712946,
       "camera_distance_applied": 25.36559295654297,
       "camera_distance_requested": 25.36559295654297,
       "camera_pitch": 0.11999999731779099,
@@ -113,11 +116,8 @@
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "091602a006a7cbb8e4f2c7b2ee844357d2a35983756f3dd8b371105a101039a7",
+      "sha256": "c73403e0a4c390f5a1b383e9d715a3b71f16dec393b9246f66b9867133e3bb05",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-23",
-  "slug": "megaptera-novaeangliae",
-  "inspected_by_generator": false
+  ]
 }
